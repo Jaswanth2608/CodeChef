@@ -3,17 +3,6 @@
 // Language: Java​
 // Verdict: Accepted
 // URL: https://www.codechef.com/START267D/problems/DOMSWAP
-// Solved on: 2026-12-02T14:37:58.600Z
+// Solved on: 2026-12-02T14:47:09.864Z
 
-import java.util.*;
-import java.lang.*;
-import java.io.*;
-
-class Codechef
-{
-	public static void main (String[] args) throws java.lang.Exception
-	{
-		// your code goes here
-
-	}
-}
+// source not captured automatically - open the solution page and copy it manually
