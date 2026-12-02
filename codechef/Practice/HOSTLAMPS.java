@@ -3,11 +3,17 @@
 // Language: Java​
 // Verdict: Accepted
 // URL: https://www.codechef.com/START267D/problems/HOSTLAMPS
-// Solved on: 2026-12-02T14:51:00.031Z
+// Solved on: 2026-12-02T14:51:30.616Z
 
-5
-1
-2
-3
-4
-5
+import java.util.*;
+import java.lang.*;
+import java.io.*;
+
+class Codechef
+{
+	public static void main (String[] args) throws java.lang.Exception
+	{
+		// your code goes here
+
+	}
+}
