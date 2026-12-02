@@ -3,6 +3,6 @@
 // Language: Java​
 // Verdict: Accepted
 // URL: https://www.codechef.com/START267D/problems/EXAMRES
-// Solved on: 2026-12-02T14:47:22.518Z
+// Solved on: 2026-12-02T14:50:13.422Z
 
-35 50 35
+// source not captured automatically - open the solution page and copy it manually
