@@ -1,0 +1,9 @@
+// Problem: Weather Observation Station 3
+// Platform: hackerrank
+// Language: db2
+// Verdict: Accepted
+// URL: https://www.hackerrank.com/challenges/weather-observation-station-3/problem?isFullScreen=true
+// Solved on: 2026-12-12T06:14:32.898Z
+
+
+SELECT DISTINCT CITY FROM STATION WHERE MOD(ID,2)=0;
