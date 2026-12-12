@@ -1,0 +1,8 @@
+// Problem: Select All
+// Platform: hackerrank
+// Language: db2
+// Verdict: Accepted
+// URL: https://www.hackerrank.com/challenges/select-all-sql/problem?isFullScreen=true
+// Solved on: 2026-12-12T05:59:38.507Z
+
+SELECT * FROM CITY;
