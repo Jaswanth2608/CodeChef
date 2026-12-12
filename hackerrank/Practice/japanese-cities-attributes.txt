@@ -1,0 +1,8 @@
+// Problem: Japanese Cities' Attributes
+// Platform: hackerrank
+// Language: db2
+// Verdict: Accepted
+// URL: https://www.hackerrank.com/challenges/japanese-cities-attributes/problem?isFullScreen=true
+// Solved on: 2026-12-12T06:03:10.887Z
+
+SELECT * FROM CITY WHERE COUNTRYCODE='JPN';
