@@ -3,6 +3,6 @@
 // Language: db2
 // Verdict: Accepted
 // URL: https://www.hackerrank.com/challenges/japanese-cities-name/problem?isFullScreen=true
-// Solved on: 2026-12-12T06:05:31.825Z
+// Solved on: 2026-12-12T06:05:49.282Z
 
-SELECT * FROM CITY WHERE COUNTRYCODE='JPN';
+SELECT NAME FROM CITY WHERE COUNTRYCODE='JPN';
