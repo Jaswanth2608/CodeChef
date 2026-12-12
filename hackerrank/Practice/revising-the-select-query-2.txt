@@ -1,0 +1,9 @@
+// Problem: Revising the Select Query II
+// Platform: hackerrank
+// Language: db2
+// Verdict: Accepted
+// URL: https://www.hackerrank.com/challenges/revising-the-select-query-2/problem?isFullScreen=true
+// Solved on: 2026-12-12T05:56:15.916Z
+
+
+SELECT NAME FROM CITY WHERE POPULATION>120000 AND COUNTRYCODE='USA';
