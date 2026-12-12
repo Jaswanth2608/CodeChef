@@ -3,25 +3,6 @@
 // Language: Java​
 // Verdict: Accepted
 // URL: https://www.codechef.com/START263D/problems/FIVECOIN
-// Solved on: 2026-12-02T14:52:06.310Z
+// Solved on: 2026-12-12T06:02:03.970Z
 
-import java.util.*;
-import java.lang.*;
-import java.io.*;
-
-class Codechef
-{
-    public static void main (String[] args) throws java.lang.Exception
-    {
-        Scanner sc = new Scanner(System.in);
-            int x = sc.nextInt();
-
-            if (x < 5) {
-                System.out.println(x);
-            }
-            else {
-                int a = x - 5;
-                System.out.println(a + 1);
-            }
-    }
-}
+// source not captured automatically - open the solution page and copy it manually
