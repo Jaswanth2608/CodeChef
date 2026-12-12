@@ -1,0 +1,9 @@
+// Problem: Weather Observation Station 1
+// Platform: hackerrank
+// Language: db2
+// Verdict: Accepted
+// URL: https://www.hackerrank.com/challenges/weather-observation-station-1/problem?isFullScreen=true
+// Solved on: 2026-12-12T06:06:49.404Z
+
+
+SELECT CITY,STATE FROM STATION;
