@@ -3,12 +3,6 @@
 // Language: Java​
 // Verdict: Accepted
 // URL: https://www.codechef.com/START269D/problems/BADGEMAX
-// Solved on: 2026-12-16T15:41:53.978Z
+// Solved on: 2026-12-16T15:43:07.837Z
 
-3
-5
-1 1 1 2 3
-4
-1 2 3 4
-6
-4 4 5 5 5 6
+// source not captured automatically - open the solution page and copy it manually
