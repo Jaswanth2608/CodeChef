@@ -1,0 +1,8 @@
+// Problem: BROKENKEYS
+// Platform: codechef
+// Language: ​​
+// Verdict: Accepted
+// URL: https://www.codechef.com/START270D/problems/BROKENKEYS
+// Solved on: 2026-12-23T15:56:17.489Z
+
+# cook your dish here
