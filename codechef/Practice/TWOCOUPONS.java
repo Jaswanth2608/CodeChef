@@ -3,6 +3,6 @@
 // Language: Java​
 // Verdict: Accepted
 // URL: https://www.codechef.com/START270D/problems/TWOCOUPONS
-// Solved on: 2026-12-23T15:47:45.354Z
+// Solved on: 2026-12-23T15:50:21.661Z
 
-100 20
+// source not captured automatically - open the solution page and copy it manually
